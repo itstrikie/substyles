@@ -1,0 +1,14 @@
+{
+  "description": "Soft yellow with a light shadow, like a subtitled film.",
+  "author": "trikieytb-crypto",
+  "font": "DM Sans",
+  "size": 58,
+  "bold": false,
+  "color": "#FFE070",
+  "outline_color": "#1A1A1A",
+  "outline": 2,
+  "shadow_color": "#000000A0",
+  "shadow": 3,
+  "box": false,
+  "margin": 70
+}

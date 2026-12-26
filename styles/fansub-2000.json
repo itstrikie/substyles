@@ -1,0 +1,14 @@
+{
+  "description": "Yellow text and a thick blue outline, like old fansubs.",
+  "author": "trikieytb-crypto",
+  "font": "Comic Relief",
+  "size": 62,
+  "bold": true,
+  "color": "#FFF27A",
+  "outline_color": "#1B2A6B",
+  "outline": 5,
+  "shadow_color": "#00000080",
+  "shadow": 3,
+  "box": false,
+  "margin": 55
+}

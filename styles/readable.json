@@ -1,0 +1,14 @@
+{
+  "description": "Extra large text with a heavy outline, for small or distant screens.",
+  "author": "trikieytb-crypto",
+  "font": "Fira Sans",
+  "size": 86,
+  "bold": true,
+  "color": "#FFFFFF",
+  "outline_color": "#000000",
+  "outline": 6,
+  "shadow_color": "#000000",
+  "shadow": 0,
+  "box": false,
+  "margin": 60
+}

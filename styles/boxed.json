@@ -1,0 +1,14 @@
+{
+  "description": "White text on a dark box, readable on any background.",
+  "author": "trikieytb-crypto",
+  "font": "Inter",
+  "size": 52,
+  "bold": false,
+  "color": "#FFFFFF",
+  "outline_color": "#101014D9",
+  "outline": 12,
+  "shadow_color": "#00000000",
+  "shadow": 0,
+  "box": true,
+  "margin": 70
+}

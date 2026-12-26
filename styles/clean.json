@@ -1,0 +1,14 @@
+{
+  "description": "White text with a thin black outline, easy on the eyes.",
+  "author": "trikieytb-crypto",
+  "font": "Inter",
+  "size": 56,
+  "bold": true,
+  "color": "#FFFFFF",
+  "outline_color": "#000000",
+  "outline": 3,
+  "shadow_color": "#000000",
+  "shadow": 0,
+  "box": false,
+  "margin": 60
+}
