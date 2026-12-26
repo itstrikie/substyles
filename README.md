@@ -2,9 +2,9 @@
 
 Subtitle styles made by the community, and a small tool to apply them to your `.ass` and `.srt` files.
 
-**[See all the styles in the gallery](https://trikieytb-crypto.github.io/substyles/)**
+**[See all the styles in the gallery](https://itstrikie.github.io/substyles/)**
 
-![Preview of the readable style](https://trikieytb-crypto.github.io/substyles/readable.png)
+![Preview of the readable style](https://itstrikie.github.io/substyles/readable.png)
 
 ## Use a style
 

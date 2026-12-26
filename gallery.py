@@ -94,4 +94,4 @@ def build(repo, fonts=None):
 
 if __name__ == "__main__":
     import os
-    build(os.environ.get("GITHUB_REPOSITORY", "trikieytb-crypto/substyles"))
+    build(os.environ.get("GITHUB_REPOSITORY", "itstrikie/substyles"))
